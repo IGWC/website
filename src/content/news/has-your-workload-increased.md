@@ -6,7 +6,7 @@ description: "Graduate workers across IU have been reporting higher workloads,
 date: 2026-09-16
 listserv: igwc-ue-l
 ---
-## **Fill out the [SAA Workload Increase Survey](https://igwc.work/contract-violations)**
+## Fill out the [SAA Workload Increase Survey](https://igwc.work/contract-violations)
 
 Graduate workers across IU have been reporting higher workloads, especially in instructional labor—in some cases doubling the number of students, course sections, or courses. The problem has been especially clear in places like Luddy and Jacobs, but across the College of Arts and Sciences, similar policies have attempted to extract more labor from graduate workers without a commensurate increase in pay. 
 
