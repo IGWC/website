@@ -9,8 +9,6 @@ description: >-
 date: 2026-12-01
 listserv: igwc-ue-l
 ---
-# IGWC once again represents the majority of IU Graduate Workers: Celebrate with us this Friday (12/4) at 7pm at Atlas
-
 The majority of graduate workers at IU have once again voiced their support for a living wage and collective bargaining for issues like contracts, benefits, and working conditions by signing union cards. 
 
 As we prepare to submit our demand for collective bargaining in January, we want to take a moment to celebrate the solidarity we've built between graduate workers since 2019. **Join us for a majority celebration at [Atlas Ballroom](https://maps.app.goo.gl/SzJ2Sq8MTCXnwDbs9) this Friday, December 4, at 7pm!**
